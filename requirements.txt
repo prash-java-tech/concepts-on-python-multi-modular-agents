@@ -1,0 +1,10 @@
+# --- Web framework ---
+fastapi==0.115.0          # Modern async Python web framework for the HTTP API layer
+uvicorn[standard]==0.30.6 # ASGI server used to run the FastAPI app
+
+# --- Data validation ---
+pydantic==2.9.2           # Declarative request / response schemas with type checking
+
+# --- AI / NLP layer ---
+rapidfuzz==3.10.0         # Fast fuzzy-string matching used by the intent classifier
+                          # to handle typos and synonym variations in user prompts
